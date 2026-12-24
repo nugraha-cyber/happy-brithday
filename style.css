@@ -1,0 +1,28 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #ffeef5; color: #333; text-align: center; }
+.hidden { display: none; }
+
+.pembuka { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 15px; padding: 20px; }
+.amplop { font-size: 100px; cursor: pointer; animation: goyang 1s infinite; }
+@keyframes goyang { 0%,100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
+
+button { background: #ff5e8a; color: white; border: none; padding: 12px 25px; border-radius: 25px; font-size: 16px; cursor: pointer; }
+
+.header { padding: 30px 15px; background: #ff5e8a; color: white; }
+.header h1 { font-size: 28px; margin-bottom: 5px; }
+#countdown { margin-top: 10px; background: rgba(255,255,255,0.2); padding: 8px; border-radius: 10px; }
+
+.card { background: white; margin: 15px; padding: 20px; border-radius: 15px; box-shadow: 0 3px 10px rgba(0,0,0,0.1); text-align: left; }
+.card h2 { margin-bottom: 12px; text-align: center; }
+.card p { line-height: 1.6; }
+.dari { text-align: right; margin-top: 10px; font-weight: bold; }
+
+.galeri { display: flex; flex-direction: column; gap: 12px; }
+.kenangan { padding: 18px; border-radius: 12px; text-align: center; }
+.kenangan.pink { background: #ffe0ec; }
+.kenangan.biru { background: #e0f0ff; }
+.kenangan.kuning { background: #fff3c4; }
+.emoji { font-size: 45px; margin-bottom: 5px; }
+
+.center { text-align: center; }
+.footer { padding: 20px; font-size: 13px; color: #999; }
